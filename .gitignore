@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Company brief (may contain sensitive prospect data)
+company-brief.json
+
+# Crawl data (fetched from ADLS, not committed)
+crawl-data/
+
+# Screenshots
+screenshots/
