@@ -21,10 +21,10 @@ export interface SiteCopy {
   };
   form: {
     nameLabel: string; namePlaceholder: string;
-    contactLabel: string; contactPlaceholder: string;
-    messageLabel: string; messagePlaceholder: string;
+    ortLabel: string; ortPlaceholder: string;
+    leistungLabel: string; leistungOptions: string[];
+    kontaktLabel: string; kontaktOptions: string[];
     submitLabel: string; privacyNote: string;
-    successMessage: string; errorMessage: string;
   };
   mobileCta: string;
   footer: { copyright: string };

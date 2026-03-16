@@ -97,16 +97,16 @@ export const de: SiteCopy = {
     "hours": "Mo–Fr 07:00–17:00 Uhr"
   },
   "form": {
-    "nameLabel": "Ihr Name",
+    "nameLabel": "Name",
     "namePlaceholder": "Max Mustermann",
-    "contactLabel": "Telefon oder E-Mail",
-    "contactPlaceholder": "+49 2644 3502 oder mail@example.de",
-    "messageLabel": "Ihr Projekt (optional)",
-    "messagePlaceholder": "Beschreiben Sie kurz Ihr Vorhaben — Dachstuhl, Sanierung, Anbau, Möbel …",
-    "submitLabel": "Nachricht senden",
-    "privacyNote": "Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu.",
-    "successMessage": "Vielen Dank! Wir melden uns schnellstmöglich bei Ihnen.",
-    "errorMessage": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+    "ortLabel": "Ort",
+    "ortPlaceholder": "z. B. Leubsdorf, Neuwied, Koblenz",
+    "leistungLabel": "Gewünschte Leistung",
+    "leistungOptions": ["Denkmalpflege", "Holzbau", "Holzrahmenbau"],
+    "kontaktLabel": "Bevorzugter Kontakt",
+    "kontaktOptions": ["Per E-Mail", "Per Telefon"],
+    "submitLabel": "Anfrage senden",
+    "privacyNote": "Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu."
   },
   "mobileCta": "Jetzt anfragen",
   "footer": {
